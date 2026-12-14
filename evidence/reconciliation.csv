@@ -1,0 +1,5 @@
+"invoice","payment","status","detail"
+"INV-1","f7b9e754f57a4cb46419b0ac19553c90254c59ffb661de2ed34ac8bcfbc9ef40","matched",""
+"INV-2","d7bfab94dc2173e0c2f9ea3c418eef753ad4a2ad6a68466c10d0b4023eed3b55","amount-or-asset-mismatch","expected 25 XLM, got 24.0000000 XLM"
+"INV-3","","missing-payment","no payment with memo order-3"
+"","d2995b8e3ff2d15992f7408378a705be6f3d250799750ffa522e1a4179b0af3a","unmatched-payment","memo mystery-9"

@@ -1,0 +1,17 @@
+{
+  "name": "stellar-merchant-reconcile",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Small-merchant Stellar receipt reconciliation: match expected invoices to incoming testnet payments by memo+amount+asset and explain every mismatch.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node testnet-demo.mjs",
+    "test": "node --test 'test/*.test.mjs'",
+    "demo:testnet": "node testnet-demo.mjs"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0"
+  },
+  "license": "MIT"
+}

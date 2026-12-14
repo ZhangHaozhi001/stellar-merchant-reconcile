@@ -1,0 +1,108 @@
+{
+  "network": "stellar-testnet",
+  "generatedAt": "2026-12-14T23:31:28.332Z",
+  "horizon": "https://horizon-testnet.stellar.org",
+  "payer": "GCBYZJSPQENBE22TEGGB6J3W7WCSLQNZT5FGK3IT4SMRJJ3PKF5UMHW4",
+  "merchant": "GDC3ASC57ELVEOF44HYEXXBMP6U5W2BP3XMVYJHUNKHEQN4C7YN22HRK",
+  "invoices": [
+    {
+      "id": "INV-1",
+      "memo": "order-1",
+      "amount": "10",
+      "asset": "XLM"
+    },
+    {
+      "id": "INV-2",
+      "memo": "order-2",
+      "amount": "25",
+      "asset": "XLM"
+    },
+    {
+      "id": "INV-3",
+      "memo": "order-3",
+      "amount": "7.5",
+      "asset": "XLM"
+    }
+  ],
+  "paymentTransactions": [
+    {
+      "memo": "order-1",
+      "amount": "10",
+      "hash": "f7b9e754f57a4cb46419b0ac19553c90254c59ffb661de2ed34ac8bcfbc9ef40",
+      "ledger": 6253484,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/f7b9e754f57a4cb46419b0ac19553c90254c59ffb661de2ed34ac8bcfbc9ef40"
+    },
+    {
+      "memo": "order-2",
+      "amount": "24",
+      "hash": "d7bfab94dc2173e0c2f9ea3c418eef753ad4a2ad6a68466c10d0b4023eed3b55",
+      "ledger": 6253485,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/d7bfab94dc2173e0c2f9ea3c418eef753ad4a2ad6a68466c10d0b4023eed3b55"
+    },
+    {
+      "memo": "mystery-9",
+      "amount": "3",
+      "hash": "d2995b8e3ff2d15992f7408378a705be6f3d250799750ffa522e1a4179b0af3a",
+      "ledger": 6253486,
+      "explorer": "https://stellar.expert/explorer/testnet/tx/d2995b8e3ff2d15992f7408378a705be6f3d250799750ffa522e1a4179b0af3a"
+    }
+  ],
+  "fetchedPayments": [
+    {
+      "id": "f7b9e754f57a4cb46419b0ac19553c90254c59ffb661de2ed34ac8bcfbc9ef40",
+      "memo": "order-1",
+      "amount": "10.0000000",
+      "asset": "XLM"
+    },
+    {
+      "id": "d7bfab94dc2173e0c2f9ea3c418eef753ad4a2ad6a68466c10d0b4023eed3b55",
+      "memo": "order-2",
+      "amount": "24.0000000",
+      "asset": "XLM"
+    },
+    {
+      "id": "d2995b8e3ff2d15992f7408378a705be6f3d250799750ffa522e1a4179b0af3a",
+      "memo": "mystery-9",
+      "amount": "3.0000000",
+      "asset": "XLM"
+    }
+  ],
+  "reconciliation": {
+    "matched": [
+      {
+        "invoice": "INV-1",
+        "payment": "f7b9e754f57a4cb46419b0ac19553c90254c59ffb661de2ed34ac8bcfbc9ef40"
+      }
+    ],
+    "issues": [
+      {
+        "invoice": "INV-2",
+        "payment": "d7bfab94dc2173e0c2f9ea3c418eef753ad4a2ad6a68466c10d0b4023eed3b55",
+        "kind": "amount-or-asset-mismatch",
+        "detail": "expected 25 XLM, got 24.0000000 XLM"
+      },
+      {
+        "invoice": "INV-3",
+        "kind": "missing-payment",
+        "detail": "no payment with memo order-3"
+      },
+      {
+        "payment": "d2995b8e3ff2d15992f7408378a705be6f3d250799750ffa522e1a4179b0af3a",
+        "kind": "unmatched-payment",
+        "detail": "memo mystery-9"
+      }
+    ],
+    "summary": {
+      "invoices": 3,
+      "matched": 1,
+      "issues": 3
+    }
+  },
+  "reportAnchor": {
+    "sha256": "53026a1951f2a8e22bd4554033951404358b7c57648ecd349de7791a48eabd1e",
+    "hash": "1c7e22ba3b20eb45cc7c91497b27a10e386d0a8f2bc9aa17abd4f88ab0a5f277",
+    "ledger": 6253487,
+    "explorer": "https://stellar.expert/explorer/testnet/tx/1c7e22ba3b20eb45cc7c91497b27a10e386d0a8f2bc9aa17abd4f88ab0a5f277",
+    "accountDataKey": "recon-report-sha256"
+  }
+}
